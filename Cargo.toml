@@ -1,0 +1,9 @@
+[package]
+name = "rust-file-hasher"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Compute and verify cryptographic file hashes."
+
+[dependencies]
+sha2 = "0.10"
